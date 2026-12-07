@@ -8,8 +8,8 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">Jason Scholl&#39;s GitHub Stats, Rank: B</title>
-        <desc id="descId">Total Stars Earned: 11, Total Commits  : 3019, Total PRs: 2721, Total Issues: 14, Contributed to (last year): 1</desc>
+        <title id="titleId">Jason Scholl&#39;s GitHub Stats, Rank: B+</title>
+        <desc id="descId">Total Stars Earned: 11, Total Commits  : 3019, Total PRs: 2728, Total Issues: 14, Contributed to (last year): 1</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 126.43974567251371;
+        stroke-dashoffset: 125.09718470944118;
       }
     }
   
